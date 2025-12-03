@@ -1,5 +1,10 @@
-## Hi there 👋
+## It's me, Josh
 
+### Things I code
+- Web apps
+- SwiftUI Apps
+- macOS tweaks
+- Whatever unconventional device that has a c toolchain
 <!--
 **Melonchanism/melonchanism** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
